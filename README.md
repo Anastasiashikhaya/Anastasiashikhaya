@@ -6,6 +6,11 @@
 </p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anastasiashikhaya&label=Profile%20Views&color=ff69b4&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/anastasiashikhaya?label=Followers&style=flat&color=ff69b4" alt="GitHub followers" />
+</p>
+
+<p align="center">
   &lt;/&gt; Developer &nbsp;|&nbsp; 🤖 AI Enthusiast &nbsp;|&nbsp; ⚙ Problem Solver
   <br/>
   📍 Nairobi, Kenya
@@ -20,32 +25,32 @@ Passionate about software engineering, artificial intelligence and building tech
 
 **01 — PROGRAMMING**
 <br/>
-![Python](https://img.shields.io/badge/Python-28243A?style=flat-square&labelColor=FF69B4)
-![JavaScript](https://img.shields.io/badge/JavaScript-28243A?style=flat-square&labelColor=FF69B4)
-![TypeScript](https://img.shields.io/badge/TypeScript-28243A?style=flat-square&labelColor=FF69B4)
-![Java](https://img.shields.io/badge/Java-28243A?style=flat-square&labelColor=FF69B4)
-![C](https://img.shields.io/badge/C-28243A?style=flat-square&labelColor=FF69B4)
-![C++](https://img.shields.io/badge/C%2B%2B-28243A?style=flat-square&labelColor=FF69B4)
+![Python](https://img.shields.io/badge/Python-28243A?style=flat-square&labelColor=64748B)
+![JavaScript](https://img.shields.io/badge/JavaScript-28243A?style=flat-square&labelColor=64748B)
+![TypeScript](https://img.shields.io/badge/TypeScript-28243A?style=flat-square&labelColor=64748B)
+![Java](https://img.shields.io/badge/Java-28243A?style=flat-square&labelColor=64748B)
+![C](https://img.shields.io/badge/C-28243A?style=flat-square&labelColor=64748B)
+![C++](https://img.shields.io/badge/C%2B%2B-28243A?style=flat-square&labelColor=64748B)
 
 **02 — FRONTEND & BACKEND**
 <br/>
-![React](https://img.shields.io/badge/React-28243A?style=flat-square&labelColor=FF69B4)
-![HTML5](https://img.shields.io/badge/HTML5-28243A?style=flat-square&labelColor=FF69B4)
-![CSS3](https://img.shields.io/badge/CSS3-28243A?style=flat-square&labelColor=FF69B4)
-![Tailwind](https://img.shields.io/badge/Tailwind-28243A?style=flat-square&labelColor=FF69B4)
-![Node.js](https://img.shields.io/badge/Node.js-28243A?style=flat-square&labelColor=FF69B4)
-![Express](https://img.shields.io/badge/Express-28243A?style=flat-square&labelColor=FF69B4)
-![Django](https://img.shields.io/badge/Django-28243A?style=flat-square&labelColor=FF69B4)
+![React](https://img.shields.io/badge/React-28243A?style=flat-square&labelColor=64748B)
+![HTML5](https://img.shields.io/badge/HTML5-28243A?style=flat-square&labelColor=64748B)
+![CSS3](https://img.shields.io/badge/CSS3-28243A?style=flat-square&labelColor=64748B)
+![Tailwind](https://img.shields.io/badge/Tailwind-28243A?style=flat-square&labelColor=64748B)
+![Node.js](https://img.shields.io/badge/Node.js-28243A?style=flat-square&labelColor=64748B)
+![Express](https://img.shields.io/badge/Express-28243A?style=flat-square&labelColor=64748B)
+![Django](https://img.shields.io/badge/Django-28243A?style=flat-square&labelColor=64748B)
 
 **03 — AI, DATA & TOOLS**
 <br/>
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-28243A?style=flat-square&labelColor=FF69B4)
-![PyTorch](https://img.shields.io/badge/PyTorch-28243A?style=flat-square&labelColor=FF69B4)
-![MongoDB](https://img.shields.io/badge/MongoDB-28243A?style=flat-square&labelColor=FF69B4)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-28243A?style=flat-square&labelColor=FF69B4)
-![AWS](https://img.shields.io/badge/AWS-28243A?style=flat-square&labelColor=FF69B4)
-![Docker](https://img.shields.io/badge/Docker-28243A?style=flat-square&labelColor=FF69B4)
-![Git](https://img.shields.io/badge/Git-28243A?style=flat-square&labelColor=FF69B4)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-28243A?style=flat-square&labelColor=64748B)
+![PyTorch](https://img.shields.io/badge/PyTorch-28243A?style=flat-square&labelColor=64748B)
+![MongoDB](https://img.shields.io/badge/MongoDB-28243A?style=flat-square&labelColor=64748B)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-28243A?style=flat-square&labelColor=64748B)
+![AWS](https://img.shields.io/badge/AWS-28243A?style=flat-square&labelColor=64748B)
+![Docker](https://img.shields.io/badge/Docker-28243A?style=flat-square&labelColor=64748B)
+![Git](https://img.shields.io/badge/Git-28243A?style=flat-square&labelColor=64748B)
 
 ---
 
