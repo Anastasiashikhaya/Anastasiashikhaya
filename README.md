@@ -1,107 +1,139 @@
 
-# Hey, I'm Anastasia 👩‍💻
-
-[![Profile Views](https://komarev.com/ghpvc/?username=anastasiashikhaya&color=FF6B8B&style=flat)](https://github.com/anastasiashikhaya)
-[![Followers](https://img.shields.io/github/followers/anastasiashikhaya?label=Follow&style=social)](https://github.com/anastasiashikhaya)
+# Hey, I'm Anastasia! 👩‍💻
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF6B8B&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Full-Stack+Developer;Applied+AI+%7C+Machine+Learning;Python+%7C+JavaScript+%7C+TypeScript;React+%7C+Node.js+%7C+Django;C+%7C+C%2B%2B+%7C+Java;AI+Enthusiast+%7C+Problem+Solver;Building+Intelligent+Solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FF6B8B&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Applied+AI+Enthusiast;Mathematics+%7C+Technology+%7C+Innovation;Building+Ideas+Into+Reality" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anastasiashikhaya&label=Profile%20Views&color=ff6b8b&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/anastasiashikhaya?label=Followers&style=flat&color=ff6b8b" alt="GitHub followers" />
 </p>
 
 ---
 
-## 💡 About Me
+## 👩‍💻 About Me
 
-Software Engineer with a background in Mathematics and Software Engineering, passionate about **Full-Stack Development, Applied AI, Machine Learning and intelligent technology solutions**.
+I'm a software developer with a background in Mathematics and a growing passion for Artificial Intelligence.
 
-- 💻 Building scalable web applications and REST APIs.
-- 🤖 Exploring AI, ML, LLMs and custom model development.
-- 🧠 Interested in algorithms, mathematics and problem-solving.
-- 🚀 Turning ideas into practical technology solutions.
+- 💻 Interested in Full Stack Development and Applied AI.
+- 🧠 Exploring Machine Learning, AI systems and mathematical foundations.
+- 🚀 Building practical projects that solve real-world problems.
+- 📍 Based in Nairobi, Kenya.
+- 🎯 Goal: Develop intelligent applications and explore building AI models from the ground up.
 
-🌍 Nairobi, Kenya  
-🔗 [Portfolio](https://anastasia-portfolio.onrender.com) | [LinkedIn](https://www.linkedin.com/in/anastasia-shikhaya-744457370/)
+🌐 **Portfolio:** [Visit my portfolio](https://anastasia-portfolio.onrender.com)
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Technology Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,html,css,react,tailwind,nodejs,express,django,mongodb,postgres,mysql,docker,aws,git,github,linux,vscode&perline=8" />
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp" />
 </p>
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Python, JavaScript, TypeScript, Java, C, C++, SQL |
-| **Frontend** | React, HTML5, CSS3, Tailwind CSS |
-| **Backend** | Node.js, Express.js, Django, REST APIs |
-| **Databases** | MongoDB, PostgreSQL, MySQL |
-| **AI & ML** | Applied AI, ML fundamentals, LLMs, custom datasets |
-| **Cloud & Tools** | AWS, Docker, Git, GitHub, Linux, CI/CD |
+### 🎨 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" />
+</p>
+
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django" />
+</p>
+
+### 🤖 Artificial Intelligence & Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
+</p>
+
+**Areas of interest:** Applied AI · Machine Learning · LLMs · AI Chatbots · Custom Datasets · Mathematical Foundations
+
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase" />
+</p>
+
+### ☁️ Cloud & Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode" />
+</p>
+
+### 🔧 Engineering Practices
+
+`REST APIs` · `CI/CD Fundamentals` · `Testing` · `Clean Code` · `Modular Architecture` · `Version Control`
 
 ---
 
-## 🤖 AI & Current Projects
+## 🚀 Current Projects & Interests
 
-- **AI Development:** Exploring machine learning, LLM architectures, custom datasets and GPT-style models.
-- **CareerFlow:** Full-stack job application tracker with planned AI-powered CV and job description analysis.
-- **Custom AI Chatbot:** Exploring chatbot development, model training and intelligent systems.
+- **CareerFlow:** Developing a job application tracking platform with React, Node.js, Express and MongoDB.
+- **AI Chatbots:** Exploring chatbot development, custom datasets and model architectures.
+- **Applied AI:** Strengthening my understanding of machine learning and intelligent applications.
 
 ---
 
 ## 📚 Currently Learning
 
-Applied AI • Machine Learning • AWS AI/ML • Advanced Python • LLMs • System Design • Cloud Computing.
+- Artificial Intelligence & Machine Learning
+- AWS AI & ML
+- Model Development and Evaluation
+- Advanced Full Stack Engineering
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anastasiashikhaya&show_icons=true&theme=radical&hide_border=true&title_color=FF6B8B&icon_color=FF6B8B" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anastasiashikhaya&layout=compact&theme=radical&hide_border=true&title_color=FF6B8B" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anastasiashikhaya&show_icons=true&theme=radical&hide_border=true&title_color=FF6B8B&icon_color=FF6B8B" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anastasiashikhaya&layout=compact&theme=radical&hide_border=true&title_color=FF6B8B" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=anastasiashikhaya&theme=radical&hide_border=true&ring=FF6B8B&fire=FF6B8B&currStreakLabel=FF6B8B" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=anastasiashikhaya&theme=radical&hide_border=true&ring=FF6B8B&fire=FF6B8B&currStreakLabel=FF6B8B" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anastasiashikhaya&bg_color=141321&color=FF6B8B&line=FF6B8B&point=FFFFFF&area=true&hide_border=true" />
-</p>
+### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anastasiashikhaya&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anastasiashikhaya&bg_color=141321&color=FF6B8B&line=FF6B8B&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</p>
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=anastasiashikhaya&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" />
 </p>
 
 ---
 
-## 🎌 Beyond the Code
+## 🎌 Beyond Coding
 
 <p align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="220" />
+  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="220" alt="Anime GIF" />
 </p>
 
-Anime lover, technology enthusiast and lifelong learner! 💻 
-
-I enjoy anime, exploring new technologies, solving challenging problems and discovering creative ways to bring ideas to life.
+<p align="center">
+  Anime enthusiast | Chess lover | Technology explorer | Lifelong learner
+</p>
 
 ---
 
-## 🌍 Let's Connect
+## 💌 Let's Connect
 
 <p align="center">
-  <a href="mailto:anastasiashikhaya@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white"/>
-  </a>
   <a href="https://www.linkedin.com/in/anastasia-shikhaya-744457370/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-FF6B8B?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://anastasia-portfolio.onrender.com">
-    <img src="https://img.shields.io/badge/Portfolio-FF6B8B?style=flat&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-Explore-FF6B8B?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="mailto:anastasiashikhaya@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-FF6B8B?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <b>Building. Learning. Innovating. One line of code at a time. 💗</b>
+  <i>"Turning curiosity into code, and ideas into innovation."</i> ✨
 </p>
